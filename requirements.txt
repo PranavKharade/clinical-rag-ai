@@ -5,3 +5,4 @@ llama-index-embeddings-fastembed
 llama-index-llms-groq
 llama-index-vector-stores-qdrant
 qdrant-client
+fastembed
